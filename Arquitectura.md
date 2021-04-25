@@ -19,7 +19,7 @@ El modelo de base de datos estara enfoecado tambien en cada componente del proye
 #### Pets
 ![PetsDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Pets.png)
 #### Services
-![ServicesDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Services.png)
+![ServicesDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet's%20Social%20Network-Services.png)
 #### Veterinary
 ![VeterinaryDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Veterinary.png)
 #### Social
