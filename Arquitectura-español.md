@@ -15,3 +15,14 @@ Se manejan dos tipos de bases de datos, una documental (_noSQL_) para hospedar l
 ### Base de Datos
 El modelo de base de datos estara enfoecado tambien en cada componente del proyecto, con la finalidad de que se entienda muy bien la relacion tanto dentro de cada componente, como su relacion entre estos.
 #### Identity:
+![Identity DB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Identity.png)
+#### Pets
+![PetsDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Pets.png)
+#### Services
+![ServicesDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Services.png)
+#### Veterinary
+![VeterinaryDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Veterinary.png)
+#### Social
+![SocialDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-Social.png)
+#### Direct Messaging
+![DMDB](https://github.com/davblckqueen/pet-social-network/blob/main/doc/Pet_s%20Social%20Network-DM.png)
