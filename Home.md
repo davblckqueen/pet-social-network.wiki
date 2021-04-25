@@ -4,4 +4,4 @@ Welcome to the pet-social-network wiki!
 | ----------- | ----------- |
 | Arquitectura      | [1](https://github.com/davblckqueen/pet-social-network/wiki/Arquitectura)       |
 | Seguridad   | [2](https://github.com/davblckqueen/pet-social-network/wiki/Despliegue)        |
-| Despliegue   | Text        |
+| Despliegue   | [3](https://github.com/davblckqueen/pet-social-network/wiki/Seguridad)        |
